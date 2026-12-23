@@ -1,0 +1,11 @@
+﻿Complaint_ID,Feeder_ID,Voltage_Level,Complaint_Location,Fault_Type,Required_Skill,Consumers_Affected,Severity,Reported_Date_Time,Complaint_Status,Assigned_Team_ID
+C001,F-11,11 kV,"Sector 14, Ghaziabad, Uttar Pradesh",Overcurrent trip,HT Line,850,High,2026-12-22 09:15,Open,
+C002,F-12,11 kV,"Sector 18, Ghaziabad, Uttar Pradesh",Line fault,HT Line,450,Medium,2026-12-22 09:30,Open,
+C003,F-13,11 kV,"Raj Nagar, Ghaziabad, Uttar Pradesh",Transformer overheating,Transformer,1200,High,2026-12-22 08:45,Open,
+C004,F-14,11 kV,"Vaishali, Ghaziabad, Uttar Pradesh",Underground cable fault,Cable,700,High,2026-12-22 08:30,In Progress,T07
+C005,F-15,11 kV,"Indirapuram, Ghaziabad, Uttar Pradesh",Earth fault,HT Line,950,High,2026-12-22 09:10,Open,
+C006,F-16,11 kV,"Kavi Nagar, Ghaziabad, Uttar Pradesh",Distribution transformer failure,Transformer,300,Medium,2026-12-22 07:45,Open,
+C007,F-17,11 kV,"Vasundhara, Ghaziabad, Uttar Pradesh",Metering equipment fault,Metering,120,Low,2026-12-22 08:00,Closed,T10
+C008,F-18,33 kV,"Crossings Republik, Ghaziabad, Uttar Pradesh",Substation equipment fault,Substation,1500,High,2026-12-22 08:50,Open,
+C009,F-19,11 kV,"Shastri Nagar, Ghaziabad, Uttar Pradesh",Repeated feeder tripping,HT Line,600,Medium,2026-12-22 07:30,Open,
+C010,F-20,11 kV,"Mohan Nagar, Ghaziabad, Uttar Pradesh",Cable joint fault,Cable,400,Medium,2026-12-22 09:20,Open,

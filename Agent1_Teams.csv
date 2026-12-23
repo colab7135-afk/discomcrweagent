@@ -1,0 +1,13 @@
+﻿Team_ID,Team_Location,Availability,Technical_Skill,Authorized,Current_Assignment
+T01,"Sector 12, Ghaziabad, Uttar Pradesh",Available,HT Line,Yes,None
+T02,"Sector 18, Ghaziabad, Uttar Pradesh",Busy,HT Line,Yes,Existing assignment
+T03,"Raj Nagar, Ghaziabad, Uttar Pradesh",Available,Transformer,Yes,None
+T04,"Sector 15, Ghaziabad, Uttar Pradesh",Available,HT Line,No,None
+T05,"Sector 20, Ghaziabad, Uttar Pradesh",Available,HT Line,Yes,None
+T06,"Sector 14, Ghaziabad, Uttar Pradesh",Available,HT Line,Yes,None
+T07,"Vaishali, Ghaziabad, Uttar Pradesh",Available,Cable,Yes,C004
+T08,"Indirapuram, Ghaziabad, Uttar Pradesh",Available,Transformer,Yes,None
+T09,"Kavi Nagar, Ghaziabad, Uttar Pradesh",Busy,Transformer,Yes,Existing assignment
+T10,"Vasundhara, Ghaziabad, Uttar Pradesh",Available,Metering,Yes,C007 (closed complaint)
+T11,"Crossings Republik, Ghaziabad, Uttar Pradesh",Available,Substation,Yes,None
+T12,"Mohan Nagar, Ghaziabad, Uttar Pradesh",Available,Cable,No,None
